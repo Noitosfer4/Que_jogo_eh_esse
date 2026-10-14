@@ -6,6 +6,45 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
-    path: Assets/Scenes/Menu.unity
-    guid: 8c9cfa26abfee488c85f1582747f6a02
+    path: Assets/Scenes/jogo.unity
+    guid: 2cda990e2423bbf4892e6590ba056729
+  - enabled: 1
+    path: Assets/Scenes/creditos.unity
+    guid: 84e2a7d47ea059a41be246c0487ac3f5
+  - enabled: 1
+    path: Assets/Scenes/cap4.unity
+    guid: 4eba3148f53dba045bd6be133248f121
+  - enabled: 1
+    path: Assets/Scenes/menu.unity
+    guid: a60316c6a61cbf847846d5805434d785
+  - enabled: 1
+    path: Assets/Scenes/cap3c.unity
+    guid: 226f16d78993a5c47a879ae179153984
+  - enabled: 1
+    path: Assets/Scenes/cap2.unity
+    guid: f4ae263b0962b584389193905ac15b09
+  - enabled: 1
+    path: Assets/Scenes/opcoes.unity
+    guid: e3358e2fffca71c448a2335dbe9ce4a6
+  - enabled: 1
+    path: Assets/Scenes/puzzlecoraF.unity
+    guid: 4fb32d044be317348a82f21091c50962
+  - enabled: 1
+    path: Assets/Scenes/puzzlecoraMedi.unity
+    guid: 393cfe3ee6ba3a74189c81d7b68c5ccc
+  - enabled: 1
+    path: Assets/Scenes/puzzlecoraDif.unity
+    guid: b107977f618853846bdd9aa944410f2e
+  - enabled: 1
+    path: Assets/Scenes/Cap2c.unity
+    guid: 004b1b7630016cb4da5196532e4ab887
+  - enabled: 1
+    path: Assets/Scenes/avisop.unity
+    guid: 2ac81dbad2acb4b4492944c89b591842
+  - enabled: 1
+    path: Assets/Scenes/minigamerouoas.unity
+    guid: d6dc52268bdb59f4fa21fa1c33719134
+  - enabled: 0
+    path: Assets/Scenes/PAUSE.unity
+    guid: 1d690af484554f7409fe75f55b9ac46a
   m_configObjects: {}
