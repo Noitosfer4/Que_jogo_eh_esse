@@ -1,0 +1,1066 @@
+fileFormatVersion: 2
+guid: 313c65f8b3e2f3b41a64a4cd8bce52b9
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2758142178347290776
+    second: 50_RECUO_0
+  - first:
+      213: -413189384543667572
+    second: 50_RECUO_1
+  - first:
+      213: -5124299424392330060
+    second: 50_RECUO_2
+  - first:
+      213: -702603357029553017
+    second: 50_RECUO_3
+  - first:
+      213: 8931276801541497669
+    second: 50_RECUO_4
+  - first:
+      213: 2929009377027132006
+    second: 50_RECUO_5
+  - first:
+      213: -3262343374170297144
+    second: 50_RECUO_6
+  - first:
+      213: -1678069566161078395
+    second: 50_RECUO_7
+  - first:
+      213: -316790266835106217
+    second: 50_RECUO_8
+  - first:
+      213: -4961568641925689027
+    second: 50_RECUO_9
+  - first:
+      213: -811443001541934256
+    second: 50_RECUO_10
+  - first:
+      213: 685009928899787963
+    second: 50_RECUO_11
+  - first:
+      213: 7956904065135096220
+    second: 50_RECUO_12
+  - first:
+      213: 8927565139501328474
+    second: 50_RECUO_13
+  - first:
+      213: -3760632624338518738
+    second: 50_RECUO_14
+  - first:
+      213: 553108050372643937
+    second: 50_RECUO_15
+  - first:
+      213: -3781306277607798979
+    second: 50_RECUO_16
+  - first:
+      213: 3146646090117084625
+    second: 50_RECUO_17
+  - first:
+      213: -3617499180544223031
+    second: 50_RECUO_18
+  - first:
+      213: -5141480623682346669
+    second: 50_RECUO_19
+  - first:
+      213: 6790227355137417148
+    second: 50_RECUO_20
+  - first:
+      213: -7532706970881533575
+    second: 50_RECUO_21
+  - first:
+      213: -2765803115521183160
+    second: 50_RECUO_22
+  - first:
+      213: 3715455614893501124
+    second: 50_RECUO_23
+  - first:
+      213: -5197285892356134274
+    second: 50_RECUO_24
+  - first:
+      213: 5244676244692488506
+    second: 50_RECUO_25
+  - first:
+      213: -8603146763264644622
+    second: 50_RECUO_26
+  - first:
+      213: -5486808810949986273
+    second: 50_RECUO_27
+  - first:
+      213: 3018251733031200020
+    second: 50_RECUO_28
+  - first:
+      213: 8267804825618046069
+    second: 50_RECUO_29
+  - first:
+      213: 3788537278675276063
+    second: 50_RECUO_30
+  - first:
+      213: -5619512395877655386
+    second: 50_RECUO_31
+  - first:
+      213: -5488094708968355151
+    second: 50_RECUO_32
+  - first:
+      213: -3001419238661656527
+    second: 50_RECUO_33
+  - first:
+      213: -7811493942868922591
+    second: 50_RECUO_34
+  - first:
+      213: -4880744064089125045
+    second: 50_RECUO_35
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 1
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 0
+    wrapV: 0
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 0
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: 50_RECUO_0
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 54
+        width: 28
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86f66935d4c19b9d0800000000000000
+      internalID: -2758142178347290776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 50_RECUO_1
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 54
+        width: 28
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8aff45a17e044af0800000000000000
+      internalID: -413189384543667572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 50_RECUO_2
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 59
+        width: 75
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b44b5eb2d4d2e8b0800000000000000
+      internalID: -5124299424392330060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 50_RECUO_3
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 54
+        width: 28
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78ca14628f9df36f0800000000000000
+      internalID: -702603357029553017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 50_RECUO_4
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 54
+        width: 29
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 543619a5ee442fb70800000000000000
+      internalID: 8931276801541497669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 50_RECUO_5
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 59
+        width: 75
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66a8d75828ee5a820800000000000000
+      internalID: 2929009377027132006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 50_RECUO_6
+      rect:
+        serializedVersion: 2
+        x: 316
+        y: 54
+        width: 28
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ccea3f5cf3d9b2d0800000000000000
+      internalID: -3262343374170297144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 50_RECUO_7
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 54
+        width: 28
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5873390de9c46b8e0800000000000000
+      internalID: -1678069566161078395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 50_RECUO_8
+      rect:
+        serializedVersion: 2
+        x: 382
+        y: 59
+        width: 75
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7560ef44ee88a9bf0800000000000000
+      internalID: -316790266835106217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 50_RECUO_9
+      rect:
+        serializedVersion: 2
+        x: 473
+        y: 54
+        width: 56
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d315d419b97f42bb0800000000000000
+      internalID: -4961568641925689027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 50_RECUO_10
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 59
+        width: 75
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 053cd99a3ec2db4f0800000000000000
+      internalID: -811443001541934256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 50_RECUO_11
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 54
+        width: 28
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbcffa7a6e4a18900800000000000000
+      internalID: 685009928899787963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 50_RECUO_12
+      rect:
+        serializedVersion: 2
+        x: 658
+        y: 54
+        width: 28
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c913d3af61a9c6e60800000000000000
+      internalID: 7956904065135096220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 50_RECUO_13
+      rect:
+        serializedVersion: 2
+        x: 698
+        y: 59
+        width: 74
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a582321b13515eb70800000000000000
+      internalID: 8927565139501328474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 50_RECUO_14
+      rect:
+        serializedVersion: 2
+        x: 788
+        y: 54
+        width: 29
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2dbe878d8c8fcbc0800000000000000
+      internalID: -3760632624338518738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 50_RECUO_15
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 54
+        width: 28
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16cced067d80da700800000000000000
+      internalID: 553108050372643937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 50_RECUO_16
+      rect:
+        serializedVersion: 2
+        x: 855
+        y: 59
+        width: 75
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d378b3889f9168bc0800000000000000
+      internalID: -3781306277607798979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 50_RECUO_17
+      rect:
+        serializedVersion: 2
+        x: 946
+        y: 54
+        width: 28
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d5fc4382f12bab20800000000000000
+      internalID: 3146646090117084625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 50_RECUO_18
+      rect:
+        serializedVersion: 2
+        x: 973
+        y: 54
+        width: 28
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c8156069af0ccdc0800000000000000
+      internalID: -3617499180544223031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 50_RECUO_19
+      rect:
+        serializedVersion: 2
+        x: 1013
+        y: 59
+        width: 74
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3512cdd0d9ac5a8b0800000000000000
+      internalID: -5141480623682346669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 50_RECUO_20
+      rect:
+        serializedVersion: 2
+        x: 1103
+        y: 54
+        width: 29
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbf1b17adcbbb3e50800000000000000
+      internalID: 6790227355137417148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 50_RECUO_21
+      rect:
+        serializedVersion: 2
+        x: 1131
+        y: 54
+        width: 28
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9795f738be2767790800000000000000
+      internalID: -7532706970881533575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 50_RECUO_22
+      rect:
+        serializedVersion: 2
+        x: 1170
+        y: 59
+        width: 75
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 842f0b468b4ed99d0800000000000000
+      internalID: -2765803115521183160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 50_RECUO_23
+      rect:
+        serializedVersion: 2
+        x: 1261
+        y: 54
+        width: 56
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ca25784233ff8330800000000000000
+      internalID: 3715455614893501124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 50_RECUO_24
+      rect:
+        serializedVersion: 2
+        x: 1328
+        y: 58
+        width: 75
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7aa6fd64088fd7b0800000000000000
+      internalID: -5197285892356134274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 50_RECUO_25
+      rect:
+        serializedVersion: 2
+        x: 1419
+        y: 54
+        width: 28
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3153dec145d8c840800000000000000
+      internalID: 5244676244692488506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 50_RECUO_26
+      rect:
+        serializedVersion: 2
+        x: 1446
+        y: 54
+        width: 29
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f92f09a99b7b9880800000000000000
+      internalID: -8603146763264644622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 50_RECUO_27
+      rect:
+        serializedVersion: 2
+        x: 1486
+        y: 58
+        width: 75
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f18b7d0f470fad3b0800000000000000
+      internalID: -5486808810949986273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 50_RECUO_28
+      rect:
+        serializedVersion: 2
+        x: 1577
+        y: 54
+        width: 28
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4152806b5fbf2e920800000000000000
+      internalID: 3018251733031200020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 50_RECUO_29
+      rect:
+        serializedVersion: 2
+        x: 1604
+        y: 54
+        width: 29
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57c59372fa42db270800000000000000
+      internalID: 8267804825618046069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 50_RECUO_30
+      rect:
+        serializedVersion: 2
+        x: 1644
+        y: 59
+        width: 41
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f11d3c91596939430800000000000000
+      internalID: 3788537278675276063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 50_RECUO_31
+      rect:
+        serializedVersion: 2
+        x: 1683
+        y: 58
+        width: 36
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6acdec8df3b7302b0800000000000000
+      internalID: -5619512395877655386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 50_RECUO_32
+      rect:
+        serializedVersion: 2
+        x: 1735
+        y: 54
+        width: 28
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ba8d3a70fe56d3b0800000000000000
+      internalID: -5488094708968355151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 50_RECUO_33
+      rect:
+        serializedVersion: 2
+        x: 1762
+        y: 54
+        width: 28
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1307c89ca11d856d0800000000000000
+      internalID: -3001419238661656527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 50_RECUO_34
+      rect:
+        serializedVersion: 2
+        x: 1802
+        y: 59
+        width: 41
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12fae2265aff79390800000000000000
+      internalID: -7811493942868922591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 50_RECUO_35
+      rect:
+        serializedVersion: 2
+        x: 1841
+        y: 58
+        width: 35
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4f0f5c022d144cb0800000000000000
+      internalID: -4880744064089125045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      50_RECUO_0: -2758142178347290776
+      50_RECUO_1: -413189384543667572
+      50_RECUO_10: -811443001541934256
+      50_RECUO_11: 685009928899787963
+      50_RECUO_12: 7956904065135096220
+      50_RECUO_13: 8927565139501328474
+      50_RECUO_14: -3760632624338518738
+      50_RECUO_15: 553108050372643937
+      50_RECUO_16: -3781306277607798979
+      50_RECUO_17: 3146646090117084625
+      50_RECUO_18: -3617499180544223031
+      50_RECUO_19: -5141480623682346669
+      50_RECUO_2: -5124299424392330060
+      50_RECUO_20: 6790227355137417148
+      50_RECUO_21: -7532706970881533575
+      50_RECUO_22: -2765803115521183160
+      50_RECUO_23: 3715455614893501124
+      50_RECUO_24: -5197285892356134274
+      50_RECUO_25: 5244676244692488506
+      50_RECUO_26: -8603146763264644622
+      50_RECUO_27: -5486808810949986273
+      50_RECUO_28: 3018251733031200020
+      50_RECUO_29: 8267804825618046069
+      50_RECUO_3: -702603357029553017
+      50_RECUO_30: 3788537278675276063
+      50_RECUO_31: -5619512395877655386
+      50_RECUO_32: -5488094708968355151
+      50_RECUO_33: -3001419238661656527
+      50_RECUO_34: -7811493942868922591
+      50_RECUO_35: -4880744064089125045
+      50_RECUO_4: 8931276801541497669
+      50_RECUO_5: 2929009377027132006
+      50_RECUO_6: -3262343374170297144
+      50_RECUO_7: -1678069566161078395
+      50_RECUO_8: -316790266835106217
+      50_RECUO_9: -4961568641925689027
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

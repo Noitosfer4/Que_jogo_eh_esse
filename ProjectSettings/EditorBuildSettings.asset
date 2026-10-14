@@ -6,7 +6,7 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
-    path: Assets/Scenes/jogo.unity
+    path: Assets/Scenes/Game.unity
     guid: 2cda990e2423bbf4892e6590ba056729
   - enabled: 1
     path: Assets/Scenes/creditos.unity
@@ -23,6 +23,9 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/cap2.unity
     guid: f4ae263b0962b584389193905ac15b09
+  - enabled: 1
+    path: Assets/Scenes/cap3.unity
+    guid: 9b090c88021abb349b69e95a92aa81a1
   - enabled: 1
     path: Assets/Scenes/opcoes.unity
     guid: e3358e2fffca71c448a2335dbe9ce4a6
@@ -48,3 +51,4 @@ EditorBuildSettings:
     path: Assets/Scenes/PAUSE.unity
     guid: 1d690af484554f7409fe75f55b9ac46a
   m_configObjects: {}
+  m_UseUCBPForAssetBundles: 0

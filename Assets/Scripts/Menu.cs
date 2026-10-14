@@ -1,35 +1,42 @@
 using UnityEngine;
-using UnityEngine.UI;
 using UnityEngine.SceneManagement;
 
 public class Menu : MonoBehaviour
 {
-    public GameObject pause;
-    public GameObject opcoes;
-   public static void LoadScenes(string cena) { 
-        SceneManager.LoadScene(cena);
+    public GameObject menuPanel;
+    public GameObject opcoesPanel;
+    public GameObject creditosPanel;
+
+    public void OnButtonClick(string buttonName){
+        switch (buttonName){
+            case "Jogar":
+                SceneManager.LoadScene("Game");
+                break;
+
+            case "Opções":
+                ShowOnlyPanel(opcoesPanel);
+                break;
+
+            case "Creditos":
+                ShowOnlyPanel(creditosPanel);
+                break;
+
+            case "Voltar":
+                ShowOnlyPanel(menuPanel);
+                break;
+
+            case "Sair":
+                Application.Quit();
+                break;
+        }
     }
 
-    public void socorro(){
-        opcoes.SetActive(true);
-        pause.SetActive(false);
+    private void ShowOnlyPanel(GameObject panelToShow){
+        menuPanel.SetActive(panelToShow == menuPanel);
+        opcoesPanel.SetActive(panelToShow == opcoesPanel);
     }
 
-    public void pausaai() { 
-        pause.SetActive(true);
+    public void VoltarParaMenuPrincipal(){
+        ShowOnlyPanel(menuPanel);
     }
-
-    public void voltaai() { 
-        pause.SetActive(false);
-    }
-    public void fechaessaporra(){
-        Application.Quit();
-    }
-
-    public void voltapause(){
-        opcoes.SetActive(false);
-        pause.SetActive(true);
-    }
-
-    
 }
